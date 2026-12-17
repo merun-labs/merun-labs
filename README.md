@@ -32,17 +32,17 @@ Brasília, DF, Brazil · Lead Author: **R. Morbeck** ([ORCID `0009-0009-8291-426
 |---|---|---|---|
 | **ZND-02** | [`l1i-footprint-bench`](https://github.com/merun-labs/l1i-footprint-bench) | Controlled active instruction-footprint sweep (4→512 functions) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25294685.svg)](https://doi.org/10.5281/zenodo.25294685) |
 | **ZND-06** | [`isa-gate-c17`](https://github.com/merun-labs/isa-gate-c17) | Six-class static assembly gate (`0 FP/FMA/DIV/CHK/ABI/EVEX`, MSVC+GCC) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25294687.svg)](https://doi.org/10.5281/zenodo.25294687) |
-| **ZND-07** | [`fp-fma-drift-c17`](https://github.com/merun-labs/fp-fma-drift-c17) | IEEE-754 FMA cancellation (`-2^-54` vs `0`), Kahan destruction & exact `Q32.32` | *Wave 3 (`v1.2.0`)* |
+| **ZND-07** | [`fp-fma-drift-c17`](https://github.com/merun-labs/fp-fma-drift-c17) | IEEE-754 FMA cancellation (`-2^-54` vs `0`), Kahan destruction & exact `Q32.32` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25341270.svg)](https://doi.org/10.5281/zenodo.25341270) |
 | **ZND-08** | [`multi-tu-cpuid-c17`](https://github.com/merun-labs/multi-tu-cpuid-c17) | Multi-TU isolation preventing silent VEX contamination (`28`/`56 VEX` caught) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305932.svg)](https://doi.org/10.5281/zenodo.25305932) |
-| **ZND-09** | [`branchless-crossover-c17`](https://github.com/merun-labs/branchless-crossover-c17) | Empirical Class-C entropy curves (`9.79×` peak / `15.3×` sorted inversion) | *Wave 3 (`v1.2.0`)* |
+| **ZND-09** | [`branchless-crossover-c17`](https://github.com/merun-labs/branchless-crossover-c17) | Empirical Class-C entropy curves (`9.79×` peak / `15.3×` sorted inversion) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25341279.svg)](https://doi.org/10.5281/zenodo.25341279) |
 
 ### 3. Deterministic Memory, Selection & Formal Verification (`5` Papers)
 | ID | Repository | Core Contribution | Zenodo DOI |
 |---|---|---|---|
 | **ZND-10** | [`static-arena-c17`](https://github.com/merun-labs/static-arena-c17) | Wraparound-safe zero-malloc linear arenas & sub-4 KiB `__chkstk` discipline | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305934.svg)](https://doi.org/10.5281/zenodo.25305934) |
 | **ZND-12** | [`fixed-q16-z3-c17`](https://github.com/merun-labs/fixed-q16-z3-c17) | Saturating `Q16.16` with `Z3 5.5.0` proofs (`1 SAT + 6 UNSAT`, `0 FP`) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305937.svg)](https://doi.org/10.5281/zenodo.25305937) |
-| **ZND-13** | [`deterministic-topk-c17`](https://github.com/merun-labs/deterministic-topk-c17) | Cross-libc `qsort` tie divergence & L1D Min-Heap Top-k (`48.5×–205.9×` Linux) | *Wave 3 (`v1.2.0`)* |
-| **ZND-17** | [`crc32c-failclosed-c17`](https://github.com/merun-labs/crc32c-failclosed-c17) | Fail-closed framing (`Z3`) + Multi-TU RFC 7143 `CRC32C` (`14.85 GB/s` Linux) | *Wave 3 (`v1.2.0`)* |
+| **ZND-13** | [`deterministic-topk-c17`](https://github.com/merun-labs/deterministic-topk-c17) | Cross-libc `qsort` tie divergence & L1D Min-Heap Top-k (`49.6×–206.5×` Linux) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25341288.svg)](https://doi.org/10.5281/zenodo.25341288) |
+| **ZND-17** | [`crc32c-failclosed-c17`](https://github.com/merun-labs/crc32c-failclosed-c17) | Fail-closed framing (`Z3`) + Multi-TU RFC 7143 `CRC32C` (`14.85–15.47 GB/s` Linux) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25341299.svg)](https://doi.org/10.5281/zenodo.25341299) |
 | **ZND-19** | [`merkle-btc-prior-art`](https://github.com/merun-labs/merkle-btc-prior-art) | RFC 9162 domain-separated SHA-256 Merkle timestamp anchoring on Bitcoin | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305943.svg)](https://doi.org/10.5281/zenodo.25305943) |
 
 ### 4. Security, Privacy & LGPD Compliance Engineering (`3` Papers)
